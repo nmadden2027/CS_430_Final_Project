@@ -1,0 +1,7 @@
+Model,"RMSE — 2012, year-ahead","MAE — 2012, year-ahead","R2 — 2012, year-ahead","Corr(actual, pred) — 2012, year-ahead","RMSE — Feb–Dec 2012, level-corrected","MAE — Feb–Dec 2012, level-corrected","R2 — Feb–Dec 2012, level-corrected"
+Baseline (mean),227.808,168.252,-0.189,,210.381,168.225,0.022
+Ridge regression,158.085,110.188,0.427,0.83,122.666,92.766,0.668
+KNN (k=10),168.733,119.357,0.348,0.768,139.139,104.519,0.572
+Random Forest,125.404,88.807,0.64,0.951,65.363,40.742,0.906
+Gradient Boosting (default),124.773,89.344,0.643,0.956,61.351,39.254,0.917
+Gradient Boosting (tuned),125.089,89.671,0.641,0.956,62.706,40.649,0.913
